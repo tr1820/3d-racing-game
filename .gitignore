@@ -1,0 +1,35 @@
+# Installed packages: restored by `npm install` from package-lock.json
+node_modules/
+
+# Build output: remade by `npm run build`
+dist/
+
+# Tool caches and coverage
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Local environment files and keys
+.env
+.env.*
+!.env.example
+*.local
+.npmrc
+*.pem
+*.key
+
+# Personal Claude Code settings and worktrees (.claude/launch.json is shared)
+.claude/settings.local.json
+.claude/worktrees/
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.swp
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini

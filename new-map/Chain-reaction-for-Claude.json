@@ -1,0 +1,7508 @@
+{
+  "format": "polytrack-readable-map-v1",
+  "map": {
+    "name": "Chain reaction",
+    "author": "Zeptjan",
+    "lastModified": "2026-11-14T15:40:19.000Z",
+    "sourceTrackId": "f9e81210cd73a01a4786e5c71e63e8ddb189aff661d52f2a70e6c64f14589ff7",
+    "sourceCodeSha256": "969e5587bcad22e99ca76641353f194510a3b98af2640def91d021a80fe0f561",
+    "blockCount": 4507,
+    "uniqueBlockTypes": 11,
+    "patternCount": 240,
+    "sourceEnvironment": 0,
+    "environmentName": "summer",
+    "sunAzimuthDegrees": 290,
+    "worldGeometryBounds": {
+      "min": [
+        -80,
+        0,
+        -150
+      ],
+      "max": [
+        530,
+        305,
+        420
+      ]
+    },
+    "sharedAnchorLocations": 2,
+    "instancesAtSharedAnchors": 4
+  },
+  "coordinates": {
+    "gridStep": 5,
+    "worldUnit": "source metre",
+    "handedness": "right-handed",
+    "upAxis": "+Y",
+    "quaternionOrder": "x,y,z,w",
+    "blockPivot": "authored anchor, NOT bounding-box center",
+    "worldPointFormula": "gridAnchor * 5 + basisColumns[0]*localX + basisColumns[1]*localY + basisColumns[2]*localZ",
+    "targetScaleRule": "Apply one common scale to positions, dimensions and mesh vertices. Optionally subtract ONE global origin from all world positions.",
+    "colors": "Resolve named material defaults, then override by block type and palette ID. Palette IDs are identifiers, not RGB values."
+  },
+  "playerStart": {
+    "worldPosition": [
+      1.6532731788489269e-16,
+      200.35,
+      398.65
+    ],
+    "quaternionXYZW": [
+      0,
+      1,
+      0,
+      6.123233995736766e-17
+    ],
+    "forwardDirection": [
+      0,
+      0,
+      -1
+    ],
+    "sourceStartBlocks": [
+      {
+        "gridAnchor": [
+          0,
+          40,
+          80
+        ],
+        "partId": 5,
+        "startOrder": 0
+      }
+    ]
+  },
+  "triggers": [
+    {
+      "type": "finish",
+      "sourcePartId": 78,
+      "gridAnchor": [
+        86,
+        46,
+        46
+      ],
+      "worldCenter": [
+        430,
+        232.2,
+        220
+      ],
+      "localSize": [
+        38.25,
+        3.8,
+        2
+      ],
+      "quaternionXYZW": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "checkpointOrder": null
+    }
+  ],
+  "materialDefaultsSrgb": {
+    "Road": "#949494",
+    "RoadEdgeRed": "#e7321e",
+    "RoadBarrier": "#4d4d4d",
+    "RoadEdgeWhite": "#ffffff",
+    "FinishWhite": "#ffffff",
+    "FinishBlack": "#202020",
+    "Finish": "#e7321e",
+    "StartLine": "#e7a522",
+    "Checkpoint": "#e7cb00",
+    "Pillar": "#7c7c7c",
+    "PillarEdge": "#141414",
+    "PlaneWall": "#5a5a5a",
+    "PlaneWallDetail": "#66688f",
+    "BlockSurface": "#7e7e7e"
+  },
+  "blockTypes": {
+    "0": {
+      "name": "Straight road with side barriers",
+      "instanceCount": 26,
+      "sourceModelNames": [
+        "Road/Straight"
+      ],
+      "localBounds": {
+        "min": [
+          -6.566664695739746,
+          -0.0006700903177261353,
+          -10
+        ],
+        "max": [
+          6.566664695739746,
+          0.9420112371444702,
+          10
+        ]
+      },
+      "equivalentBoxPrimitives": null,
+      "approximationAdvice": "Prefer an exact collision mesh; approximate as road deck plus two narrow barriers, never the complete bounding box.",
+      "note": null,
+      "materialOverridesByPaletteId": {
+        "1": {},
+        "2": {
+          "Road": "#5077b2",
+          "RoadBarrier": "#898989",
+          "RoadEdgeWhite": "#ffffff",
+          "RoadEdgeRed": "#1f3d6b",
+          "BlockSurface": "#878787",
+          "Pillar": "#2b4d7f",
+          "PillarEdge": "#071428",
+          "WallTrack": "#5077b2",
+          "WallTrackBottom": "#878787",
+          "WallTrackSides": "#ffffff",
+          "PlaneWall": "#1f3d6b",
+          "PlaneWallDetail": "#878787",
+          "SignYellow": "#1b2a89",
+          "SignRed": "#841901",
+          "SignBlack": "#5077b2"
+        }
+      },
+      "detector": null,
+      "meshKey": "0",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "5": {
+      "name": "Start road with side barriers",
+      "instanceCount": 1,
+      "sourceModelNames": [
+        "Road/Start"
+      ],
+      "localBounds": {
+        "min": [
+          -6.566664695739746,
+          -0.0006700903177261353,
+          -10
+        ],
+        "max": [
+          6.566664695739746,
+          0.9420112371444702,
+          10
+        ]
+      },
+      "equivalentBoxPrimitives": null,
+      "approximationAdvice": "Same basic road profile as ID0; mark as player spawn.",
+      "note": null,
+      "materialOverridesByPaletteId": {
+        "1": {}
+      },
+      "detector": null,
+      "meshKey": "5",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "20": {
+      "name": "Pillar middle segment",
+      "instanceCount": 3537,
+      "sourceModelNames": [
+        "Pillar/PillarMiddle"
+      ],
+      "localBounds": {
+        "min": [
+          -1,
+          0,
+          -1
+        ],
+        "max": [
+          1,
+          5,
+          1
+        ]
+      },
+      "equivalentBoxPrimitives": [
+        {
+          "center": [
+            0,
+            2.5,
+            0
+          ],
+          "size": [
+            2,
+            5,
+            2
+          ]
+        }
+      ],
+      "approximationAdvice": "Use the local box primitives or the exact collision mesh.",
+      "note": null,
+      "materialOverridesByPaletteId": {
+        "1": {},
+        "2": {
+          "Road": "#5077b2",
+          "RoadBarrier": "#898989",
+          "RoadEdgeWhite": "#ffffff",
+          "RoadEdgeRed": "#1f3d6b",
+          "BlockSurface": "#878787",
+          "Pillar": "#2b4d7f",
+          "PillarEdge": "#071428",
+          "WallTrack": "#5077b2",
+          "WallTrackBottom": "#878787",
+          "WallTrackSides": "#ffffff",
+          "PlaneWall": "#1f3d6b",
+          "PlaneWallDetail": "#878787",
+          "SignYellow": "#1b2a89",
+          "SignRed": "#841901",
+          "SignBlack": "#5077b2"
+        },
+        "3": {
+          "Road": "#997240",
+          "RoadBarrier": "#211001",
+          "RoadEdgeRed": "#5b2424",
+          "RoadEdgeWhite": "#510808",
+          "BlockSurface": "#b78f5b",
+          "Pillar": "#99713d",
+          "PillarEdge": "#1c1105",
+          "WallTrack": "#260b0b",
+          "WallTrackBottom": "#160606",
+          "WallTrackSides": "#75562e",
+          "PlaneWall": "#633030",
+          "PlaneWallDetail": "#aa8a53",
+          "SignYellow": "#997240",
+          "SignRed": "#d80202",
+          "SignBlack": "#601d1d"
+        }
+      },
+      "detector": null,
+      "meshKey": "20",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "22": {
+      "name": "Short capped pillar",
+      "instanceCount": 87,
+      "sourceModelNames": [
+        "Pillar/PillarShort"
+      ],
+      "localBounds": {
+        "min": [
+          -1.5,
+          0,
+          -1.5
+        ],
+        "max": [
+          1.5,
+          5,
+          1.5
+        ]
+      },
+      "equivalentBoxPrimitives": [
+        {
+          "center": [
+            0,
+            0.25,
+            0
+          ],
+          "size": [
+            3,
+            0.5,
+            3
+          ]
+        },
+        {
+          "center": [
+            0,
+            2.5,
+            0
+          ],
+          "size": [
+            2,
+            4,
+            2
+          ]
+        },
+        {
+          "center": [
+            0,
+            4.75,
+            0
+          ],
+          "size": [
+            3,
+            0.5,
+            3
+          ]
+        }
+      ],
+      "approximationAdvice": "Use the local box primitives or the exact collision mesh.",
+      "note": null,
+      "materialOverridesByPaletteId": {
+        "2": {
+          "Road": "#5077b2",
+          "RoadBarrier": "#898989",
+          "RoadEdgeWhite": "#ffffff",
+          "RoadEdgeRed": "#1f3d6b",
+          "BlockSurface": "#878787",
+          "Pillar": "#2b4d7f",
+          "PillarEdge": "#071428",
+          "WallTrack": "#5077b2",
+          "WallTrackBottom": "#878787",
+          "WallTrackSides": "#ffffff",
+          "PlaneWall": "#1f3d6b",
+          "PlaneWallDetail": "#878787",
+          "SignYellow": "#1b2a89",
+          "SignRed": "#841901",
+          "SignBlack": "#5077b2"
+        },
+        "3": {
+          "Road": "#997240",
+          "RoadBarrier": "#211001",
+          "RoadEdgeRed": "#5b2424",
+          "RoadEdgeWhite": "#510808",
+          "BlockSurface": "#b78f5b",
+          "Pillar": "#99713d",
+          "PillarEdge": "#1c1105",
+          "WallTrack": "#260b0b",
+          "WallTrackBottom": "#160606",
+          "WallTrackSides": "#75562e",
+          "PlaneWall": "#633030",
+          "PlaneWallDetail": "#aa8a53",
+          "SignYellow": "#997240",
+          "SignRed": "#d80202",
+          "SignBlack": "#601d1d"
+        }
+      },
+      "detector": null,
+      "meshKey": "22",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "25": {
+      "name": "Thin square plane",
+      "instanceCount": 43,
+      "sourceModelNames": [
+        "Planes/Plane"
+      ],
+      "localBounds": {
+        "min": [
+          -10,
+          0,
+          -10
+        ],
+        "max": [
+          10,
+          0.21000003814697266,
+          10
+        ]
+      },
+      "equivalentBoxPrimitives": [
+        {
+          "center": [
+            0,
+            0.105,
+            0
+          ],
+          "size": [
+            20,
+            0.21,
+            20
+          ]
+        }
+      ],
+      "approximationAdvice": "Use the local box primitives or the exact collision mesh.",
+      "note": null,
+      "materialOverridesByPaletteId": {
+        "2": {
+          "Road": "#5077b2",
+          "RoadBarrier": "#898989",
+          "RoadEdgeWhite": "#ffffff",
+          "RoadEdgeRed": "#1f3d6b",
+          "BlockSurface": "#878787",
+          "Pillar": "#2b4d7f",
+          "PillarEdge": "#071428",
+          "WallTrack": "#5077b2",
+          "WallTrackBottom": "#878787",
+          "WallTrackSides": "#ffffff",
+          "PlaneWall": "#1f3d6b",
+          "PlaneWallDetail": "#878787",
+          "SignYellow": "#1b2a89",
+          "SignRed": "#841901",
+          "SignBlack": "#5077b2"
+        },
+        "3": {
+          "Road": "#997240",
+          "RoadBarrier": "#211001",
+          "RoadEdgeRed": "#5b2424",
+          "RoadEdgeWhite": "#510808",
+          "BlockSurface": "#b78f5b",
+          "Pillar": "#99713d",
+          "PillarEdge": "#1c1105",
+          "WallTrack": "#260b0b",
+          "WallTrackBottom": "#160606",
+          "WallTrackSides": "#75562e",
+          "PlaneWall": "#633030",
+          "PlaneWallDetail": "#aa8a53",
+          "SignYellow": "#997240",
+          "SignRed": "#d80202",
+          "SignBlack": "#601d1d"
+        }
+      },
+      "detector": null,
+      "meshKey": "25",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "29": {
+      "name": "Full rectangular block",
+      "instanceCount": 586,
+      "sourceModelNames": [
+        "Blocks/Block"
+      ],
+      "localBounds": {
+        "min": [
+          -10,
+          0,
+          -10
+        ],
+        "max": [
+          10,
+          5,
+          10
+        ]
+      },
+      "equivalentBoxPrimitives": [
+        {
+          "center": [
+            0,
+            2.5,
+            0
+          ],
+          "size": [
+            20,
+            5,
+            20
+          ]
+        }
+      ],
+      "approximationAdvice": "Use the local box primitives or the exact collision mesh.",
+      "note": null,
+      "materialOverridesByPaletteId": {
+        "32": {
+          "BlockSurface": "#131313"
+        },
+        "35": {
+          "BlockSurface": "#93862d"
+        },
+        "38": {
+          "BlockSurface": "#20244b"
+        }
+      },
+      "detector": null,
+      "meshKey": "29",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "78": {
+      "name": "Wide flat finish platform and gate",
+      "instanceCount": 1,
+      "sourceModelNames": [
+        "Planes/PlaneFinishWide"
+      ],
+      "localBounds": {
+        "min": [
+          -10,
+          0,
+          -10
+        ],
+        "max": [
+          30,
+          4.91491174697876,
+          10
+        ]
+      },
+      "equivalentBoxPrimitives": null,
+      "approximationAdvice": "Platform is 40m wide, spanning X=-10..30, 20m long. Keep finish gate open; AABB includes gate uprights/crossbar. Use native mesh for exact collider.",
+      "note": null,
+      "materialOverridesByPaletteId": {
+        "3": {
+          "Road": "#997240",
+          "RoadBarrier": "#211001",
+          "RoadEdgeRed": "#5b2424",
+          "RoadEdgeWhite": "#510808",
+          "BlockSurface": "#b78f5b",
+          "Pillar": "#99713d",
+          "PillarEdge": "#1c1105",
+          "WallTrack": "#260b0b",
+          "WallTrackBottom": "#160606",
+          "WallTrackSides": "#75562e",
+          "PlaneWall": "#633030",
+          "PlaneWallDetail": "#aa8a53",
+          "SignYellow": "#997240",
+          "SignRed": "#d80202",
+          "SignBlack": "#601d1d"
+        }
+      },
+      "detector": {
+        "type": "finish",
+        "localCenter": [
+          10,
+          2.2,
+          0
+        ],
+        "localSize": [
+          38.25,
+          3.8,
+          2
+        ]
+      },
+      "meshKey": "78",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "130": {
+      "name": "Narrow block bridge beam",
+      "instanceCount": 215,
+      "sourceModelNames": [
+        "Blocks/BlockBridge"
+      ],
+      "localBounds": {
+        "min": [
+          -0.9799995422363281,
+          0,
+          -10
+        ],
+        "max": [
+          0.9799995422363281,
+          5,
+          10
+        ]
+      },
+      "equivalentBoxPrimitives": [
+        {
+          "center": [
+            0,
+            2.5,
+            0
+          ],
+          "size": [
+            1.96,
+            5,
+            20
+          ]
+        }
+      ],
+      "approximationAdvice": "Use the local box primitives or the exact collision mesh.",
+      "note": null,
+      "materialOverridesByPaletteId": {
+        "1": {},
+        "3": {
+          "Road": "#997240",
+          "RoadBarrier": "#211001",
+          "RoadEdgeRed": "#5b2424",
+          "RoadEdgeWhite": "#510808",
+          "BlockSurface": "#b78f5b",
+          "Pillar": "#99713d",
+          "PillarEdge": "#1c1105",
+          "WallTrack": "#260b0b",
+          "WallTrackBottom": "#160606",
+          "WallTrackSides": "#75562e",
+          "PlaneWall": "#633030",
+          "PlaneWallDetail": "#aa8a53",
+          "SignYellow": "#997240",
+          "SignRed": "#d80202",
+          "SignBlack": "#601d1d"
+        },
+        "32": {
+          "BlockSurface": "#131313"
+        },
+        "35": {
+          "BlockSurface": "#93862d"
+        },
+        "37": {
+          "BlockSurface": "#236363"
+        }
+      },
+      "detector": null,
+      "meshKey": "130",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "133": {
+      "name": "Cross intersection of narrow block beams",
+      "instanceCount": 9,
+      "sourceModelNames": [
+        "Blocks/BlockBridgeIntersectionCross"
+      ],
+      "localBounds": {
+        "min": [
+          -10,
+          0,
+          -10
+        ],
+        "max": [
+          10,
+          5,
+          10
+        ]
+      },
+      "equivalentBoxPrimitives": [
+        {
+          "center": [
+            0,
+            2.5,
+            0
+          ],
+          "size": [
+            1.96,
+            5,
+            20
+          ]
+        },
+        {
+          "center": [
+            0,
+            2.5,
+            0
+          ],
+          "size": [
+            20,
+            5,
+            1.96
+          ]
+        }
+      ],
+      "approximationAdvice": "If strict collision fidelity matters, use the native mesh or union the two boxes rather than retaining internal overlapping faces.",
+      "note": "If strict collision fidelity matters, use the native mesh or union the two boxes rather than retaining internal overlapping faces.",
+      "materialOverridesByPaletteId": {
+        "3": {
+          "Road": "#997240",
+          "RoadBarrier": "#211001",
+          "RoadEdgeRed": "#5b2424",
+          "RoadEdgeWhite": "#510808",
+          "BlockSurface": "#b78f5b",
+          "Pillar": "#99713d",
+          "PillarEdge": "#1c1105",
+          "WallTrack": "#260b0b",
+          "WallTrackBottom": "#160606",
+          "WallTrackSides": "#75562e",
+          "PlaneWall": "#633030",
+          "PlaneWallDetail": "#aa8a53",
+          "SignYellow": "#997240",
+          "SignRed": "#d80202",
+          "SignBlack": "#601d1d"
+        }
+      },
+      "detector": null,
+      "meshKey": "133",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "159": {
+      "name": "Banked straight road",
+      "instanceCount": 1,
+      "sourceModelNames": [
+        "Road/Straight"
+      ],
+      "localBounds": {
+        "min": [
+          -5.873714923858643,
+          2.0629444122314453,
+          -10
+        ],
+        "max": [
+          6.10836124420166,
+          8.562643051147461,
+          10
+        ]
+      },
+      "equivalentBoxPrimitives": null,
+      "approximationAdvice": "Reuse road profile with native internal scale/rotation/offset applied before placed orientation.",
+      "note": "Collision vertices in native-physics.json already include this internal model transform; do NOT apply it a second time.",
+      "materialOverridesByPaletteId": {
+        "2": {
+          "Road": "#5077b2",
+          "RoadBarrier": "#898989",
+          "RoadEdgeWhite": "#ffffff",
+          "RoadEdgeRed": "#1f3d6b",
+          "BlockSurface": "#878787",
+          "Pillar": "#2b4d7f",
+          "PillarEdge": "#071428",
+          "WallTrack": "#5077b2",
+          "WallTrackBottom": "#878787",
+          "WallTrackSides": "#ffffff",
+          "PlaneWall": "#1f3d6b",
+          "PlaneWallDetail": "#878787",
+          "SignYellow": "#1b2a89",
+          "SignRed": "#841901",
+          "SignBlack": "#5077b2"
+        }
+      },
+      "detector": null,
+      "meshKey": "159",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    },
+    "167": {
+      "name": "Straight-to-banked road transition",
+      "instanceCount": 1,
+      "sourceModelNames": [
+        "Road/ToTilted"
+      ],
+      "localBounds": {
+        "min": [
+          -6.5666656494140625,
+          2.0627553462982178,
+          -50.000003814697266
+        ],
+        "max": [
+          6.5698771476745605,
+          8.562835693359375,
+          10.000007629394531
+        ]
+      },
+      "equivalentBoxPrimitives": null,
+      "approximationAdvice": "Use the exact mesh or a smoothly twisted road profile, about 60m along local Z. No single wedge or bounding box is an accurate substitute.",
+      "note": "Collision vertices already include internal offset. Its road surface and barriers twist; do not replace by a solid AABB.",
+      "materialOverridesByPaletteId": {
+        "1": {}
+      },
+      "detector": null,
+      "meshKey": "167",
+      "collisionMeshAlreadyIncludesInternalModelTransform": true
+    }
+  },
+  "orientations": {
+    "0,0": {
+      "rotationCode": 0,
+      "axisCode": 0,
+      "axisName": "YPositive",
+      "quaternionXYZW": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "basisColumns": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "2,0": {
+      "rotationCode": 2,
+      "axisCode": 0,
+      "axisName": "YPositive",
+      "quaternionXYZW": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "basisColumns": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    "1,4": {
+      "rotationCode": 1,
+      "axisCode": 4,
+      "axisName": "ZPositive",
+      "quaternionXYZW": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "basisColumns": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "0,2": {
+      "rotationCode": 0,
+      "axisCode": 2,
+      "axisName": "XPositive",
+      "quaternionXYZW": [
+        0,
+        0,
+        -0.7071067811865477,
+        0.7071067811865475
+      ],
+      "basisColumns": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "3,0": {
+      "rotationCode": 3,
+      "axisCode": 0,
+      "axisName": "YPositive",
+      "quaternionXYZW": [
+        0,
+        0.7071067811865476,
+        0,
+        -0.7071067811865475
+      ],
+      "basisColumns": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ]
+    },
+    "1,0": {
+      "rotationCode": 1,
+      "axisCode": 0,
+      "axisName": "YPositive",
+      "quaternionXYZW": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "basisColumns": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "2,3": {
+      "rotationCode": 2,
+      "axisCode": 3,
+      "axisName": "XNegative",
+      "quaternionXYZW": [
+        0.7071067811865476,
+        -0.7071067811865475,
+        0,
+        0
+      ],
+      "basisColumns": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    "3,2": {
+      "rotationCode": 3,
+      "axisCode": 2,
+      "axisName": "XPositive",
+      "quaternionXYZW": [
+        0.5,
+        0.5,
+        0.5,
+        -0.5
+      ],
+      "basisColumns": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "format": "polytrack-exact-cartesian-placements-v1",
+    "coordinateUnit": "PolyTrack grid units; multiply every coordinate by 5 for source metres",
+    "propertyOrder": [
+      "typeId",
+      "rotation",
+      "axis",
+      "paletteId",
+      "checkpointOrder",
+      "startOrder"
+    ],
+    "axisOrder": [
+      "x",
+      "y",
+      "z"
+    ],
+    "expansion": "For each pattern, expand each axis to its exact listed coordinates or start + step*i for i=0..count-1. Emit every Cartesian product (x,y,z), followed by the six properties. Do not fill gaps between listed coordinates.",
+    "placementCount": 4507,
+    "patterns": [
+      {
+        "properties": [
+          0,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            0
+          ],
+          [
+            40
+          ],
+          {
+            "start": 8,
+            "step": 4,
+            "count": 18
+          }
+        ]
+      },
+      {
+        "properties": [
+          0,
+          2,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            78
+          ],
+          [
+            44
+          ],
+          {
+            "start": 8,
+            "step": 4,
+            "count": 8
+          }
+        ]
+      },
+      {
+        "properties": [
+          5,
+          0,
+          0,
+          1,
+          null,
+          0
+        ],
+        "axes": [
+          [
+            0
+          ],
+          [
+            40
+          ],
+          [
+            80
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10,
+            10,
+            14
+          ],
+          {
+            "start": 0,
+            "step": 5,
+            "count": 9
+          },
+          [
+            22,
+            26,
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10
+          ],
+          [
+            45
+          ],
+          [
+            22,
+            26,
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            62
+          ],
+          {
+            "start": 51,
+            "step": 1,
+            "count": 3
+          },
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12
+          ],
+          {
+            "start": 51,
+            "step": 1,
+            "count": 3
+          },
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -7,
+            7
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 8
+          },
+          [
+            82
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -5,
+            5
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 9
+          },
+          [
+            20,
+            40,
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -4,
+            4
+          ],
+          [
+            47
+          ],
+          [
+            20,
+            40,
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -1,
+            1
+          ],
+          [
+            39
+          ],
+          [
+            20,
+            40,
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            10,
+            14
+          ],
+          [
+            45,
+            50
+          ],
+          [
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          {
+            "start": 47,
+            "step": 1,
+            "count": 3
+          },
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          {
+            "start": 55,
+            "step": 1,
+            "count": 3
+          },
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            16,
+            28,
+            50
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 8
+          },
+          [
+            -16,
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            16,
+            28
+          ],
+          [
+            43
+          ],
+          [
+            -16,
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            18
+          ],
+          {
+            "start": 32,
+            "step": 4,
+            "count": 3
+          },
+          [
+            -14
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            20,
+            24
+          ],
+          {
+            "start": 0,
+            "step": 5,
+            "count": 11
+          },
+          [
+            -28,
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            22
+          ],
+          {
+            "start": 55,
+            "step": 1,
+            "count": 3
+          },
+          [
+            -26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            26
+          ],
+          {
+            "start": 32,
+            "step": 4,
+            "count": 3
+          },
+          [
+            -6
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            30,
+            64
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 9
+          },
+          [
+            -20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            36
+          ],
+          {
+            "start": 32,
+            "step": 4,
+            "count": 3
+          },
+          [
+            -12
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            48,
+            52
+          ],
+          {
+            "start": 0,
+            "step": 5,
+            "count": 10
+          },
+          [
+            -26,
+            -22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          [
+            45,
+            50
+          ],
+          [
+            -16,
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          {
+            "start": 51,
+            "step": 1,
+            "count": 3
+          },
+          [
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            52,
+            56
+          ],
+          {
+            "start": 0,
+            "step": 5,
+            "count": 11
+          },
+          [
+            8,
+            12
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            52
+          ],
+          {
+            "start": 32,
+            "step": 4,
+            "count": 3
+          },
+          [
+            -8
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            54
+          ],
+          {
+            "start": 55,
+            "step": 1,
+            "count": 3
+          },
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            60,
+            64,
+            100,
+            104
+          ],
+          {
+            "start": 0,
+            "step": 5,
+            "count": 10
+          },
+          [
+            22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            60,
+            64
+          ],
+          {
+            "start": 0,
+            "step": 5,
+            "count": 10
+          },
+          [
+            26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 8
+          },
+          [
+            -6,
+            6,
+            12,
+            24,
+            34,
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72,
+            92
+          ],
+          [
+            43
+          ],
+          [
+            -6,
+            6
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72,
+            84
+          ],
+          [
+            45,
+            50
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72
+          ],
+          {
+            "start": 45,
+            "step": 5,
+            "count": 3
+          },
+          [
+            34,
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            74
+          ],
+          {
+            "start": 32,
+            "step": 4,
+            "count": 3
+          },
+          [
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            76
+          ],
+          {
+            "start": 32,
+            "step": 4,
+            "count": 4
+          },
+          [
+            34
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            79,
+            95
+          ],
+          [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          [
+            58
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80,
+            96
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 9
+          },
+          [
+            40,
+            48
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80
+          ],
+          {
+            "start": 32,
+            "step": 4,
+            "count": 4
+          },
+          [
+            38
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            82
+          ],
+          {
+            "start": 32,
+            "step": 4,
+            "count": 3
+          },
+          [
+            4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            84
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 8
+          },
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            85,
+            89
+          ],
+          {
+            "start": 39,
+            "step": 1,
+            "count": 6
+          },
+          [
+            58
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            92
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 8
+          },
+          [
+            -6,
+            6
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            98
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 9
+          },
+          [
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100,
+            104
+          ],
+          {
+            "start": 0,
+            "step": 5,
+            "count": 11
+          },
+          [
+            18
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100
+          ],
+          {
+            "start": 5,
+            "step": 5,
+            "count": 9
+          },
+          [
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100,
+            104
+          ],
+          [
+            50
+          ],
+          [
+            22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            102
+          ],
+          {
+            "start": 55,
+            "step": 1,
+            "count": 3
+          },
+          [
+            20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10,
+            10,
+            14
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            22,
+            26,
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10
+          ],
+          [
+            44,
+            46,
+            47
+          ],
+          [
+            22,
+            26,
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -7,
+            7
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            82
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -5,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47
+          ],
+          [
+            20,
+            40,
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            10,
+            14
+          ],
+          [
+            44,
+            46,
+            47,
+            48,
+            49,
+            51
+          ],
+          [
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            16,
+            28,
+            50
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42
+          ],
+          [
+            -16,
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            20,
+            24
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            51
+          ],
+          [
+            -28,
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            30,
+            64
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44
+          ],
+          [
+            -20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            48,
+            52
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47
+          ],
+          [
+            -26,
+            -22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          [
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            51
+          ],
+          [
+            -16,
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            52,
+            56
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            51
+          ],
+          [
+            8,
+            12
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            60,
+            64,
+            100,
+            104
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47
+          ],
+          [
+            22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            60,
+            64
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47
+          ],
+          [
+            26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            64
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            -20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42
+          ],
+          [
+            -6,
+            6,
+            12,
+            24,
+            34,
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72,
+            84
+          ],
+          [
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            51
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72
+          ],
+          [
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            51,
+            52,
+            53,
+            54,
+            56,
+            57,
+            58,
+            59
+          ],
+          [
+            34,
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            79,
+            95
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38
+          ],
+          [
+            58
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80,
+            96
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44
+          ],
+          [
+            40,
+            48
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            84
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            84,
+            90
+          ],
+          {
+            "start": 41,
+            "step": 1,
+            "count": 6
+          },
+          [
+            59
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            92
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42
+          ],
+          [
+            -6,
+            6
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            98
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47,
+            48,
+            49
+          ],
+          [
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100,
+            104
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            51
+          ],
+          [
+            18
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100
+          ],
+          [
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            46,
+            47
+          ],
+          [
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100,
+            104
+          ],
+          [
+            48,
+            49,
+            51
+          ],
+          [
+            22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            18
+          ],
+          [
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            -14
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            26
+          ],
+          [
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            -6
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            36
+          ],
+          [
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            -12
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            52
+          ],
+          [
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            -8
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            74
+          ],
+          [
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            76
+          ],
+          [
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            34
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80
+          ],
+          [
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            38
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            82
+          ],
+          [
+            33,
+            34,
+            35,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          1,
+          4,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            78
+          ],
+          [
+            43
+          ],
+          {
+            "start": -14,
+            "step": 1,
+            "count": 9
+          }
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          2,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94
+          ],
+          [
+            45
+          ],
+          [
+            58
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          2,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80,
+            81,
+            82,
+            83,
+            84,
+            90,
+            91,
+            92,
+            93,
+            94
+          ],
+          [
+            39
+          ],
+          [
+            58
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          2,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          {
+            "start": 84,
+            "step": 1,
+            "count": 6
+          },
+          [
+            47
+          ],
+          [
+            59
+          ]
+        ]
+      },
+      {
+        "properties": [
+          20,
+          0,
+          2,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          {
+            "start": 85,
+            "step": 1,
+            "count": 5
+          },
+          [
+            41
+          ],
+          [
+            59
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            62
+          ],
+          [
+            54
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12
+          ],
+          [
+            54
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -4,
+            4
+          ],
+          [
+            49
+          ],
+          [
+            20,
+            40,
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            50
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            58
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            22
+          ],
+          [
+            58
+          ],
+          [
+            -26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          [
+            54
+          ],
+          [
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            54
+          ],
+          [
+            58
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          {
+            "start": 74,
+            "step": 4,
+            "count": 3
+          },
+          [
+            53
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            102
+          ],
+          [
+            58
+          ],
+          [
+            20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -3,
+            -1,
+            2
+          ],
+          {
+            "start": 49,
+            "step": 1,
+            "count": 5
+          },
+          [
+            69
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -2,
+            1,
+            3
+          ],
+          [
+            49
+          ],
+          [
+            69
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -2
+          ],
+          [
+            53
+          ],
+          [
+            69
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            1
+          ],
+          [
+            52
+          ],
+          [
+            69
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            49
+          ],
+          [
+            53,
+            57
+          ],
+          [
+            -13,
+            -12,
+            -11,
+            -9,
+            -8,
+            -7
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            49
+          ],
+          {
+            "start": 54,
+            "step": 1,
+            "count": 3
+          },
+          [
+            -13,
+            -11
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            49
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            -9
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            49
+          ],
+          [
+            55
+          ],
+          [
+            -8,
+            -7
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            49
+          ],
+          [
+            56
+          ],
+          [
+            -7
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            75,
+            79,
+            81
+          ],
+          {
+            "start": 53,
+            "step": 1,
+            "count": 5
+          },
+          [
+            23
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            76,
+            77,
+            80
+          ],
+          [
+            53,
+            57
+          ],
+          [
+            23
+          ]
+        ]
+      },
+      {
+        "properties": [
+          22,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            76,
+            77
+          ],
+          [
+            55
+          ],
+          [
+            23
+          ]
+        ]
+      },
+      {
+        "properties": [
+          25,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          {
+            "start": 18,
+            "step": 4,
+            "count": 3
+          },
+          [
+            44
+          ],
+          {
+            "start": -14,
+            "step": 4,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "properties": [
+          25,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            34
+          ],
+          [
+            44
+          ],
+          [
+            -10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          25,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            78
+          ],
+          [
+            44
+          ],
+          {
+            "start": 40,
+            "step": 4,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "properties": [
+          25,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            82,
+            90,
+            94
+          ],
+          [
+            46
+          ],
+          [
+            42,
+            46
+          ]
+        ]
+      },
+      {
+        "properties": [
+          25,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            86,
+            90
+          ],
+          [
+            44
+          ],
+          {
+            "start": -4,
+            "step": 4,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "properties": [
+          25,
+          3,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            30
+          ],
+          [
+            44
+          ],
+          [
+            -11
+          ]
+        ]
+      },
+      {
+        "properties": [
+          25,
+          3,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          {
+            "start": 36,
+            "step": 4,
+            "count": 8
+          },
+          [
+            44
+          ],
+          [
+            -10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          25,
+          3,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            74,
+            82
+          ],
+          [
+            44
+          ],
+          {
+            "start": -4,
+            "step": 4,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "properties": [
+          25,
+          3,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            78
+          ],
+          [
+            44
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          25,
+          2,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            78
+          ],
+          [
+            44
+          ],
+          [
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10,
+            60,
+            64
+          ],
+          [
+            48
+          ],
+          [
+            22,
+            26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10
+          ],
+          [
+            48
+          ],
+          [
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            62
+          ],
+          [
+            50
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12
+          ],
+          [
+            50
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -7,
+            7
+          ],
+          [
+            44
+          ],
+          [
+            82
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            10,
+            14
+          ],
+          [
+            44
+          ],
+          [
+            22,
+            26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            10,
+            14
+          ],
+          [
+            52
+          ],
+          [
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            46
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            54
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            20,
+            24
+          ],
+          [
+            52
+          ],
+          [
+            -28,
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            22
+          ],
+          [
+            54
+          ],
+          [
+            -26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            30
+          ],
+          [
+            46
+          ],
+          [
+            -20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            48,
+            52
+          ],
+          [
+            48
+          ],
+          [
+            -26,
+            -22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          [
+            50
+          ],
+          [
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            52,
+            56
+          ],
+          [
+            52
+          ],
+          [
+            8,
+            12
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            54
+          ],
+          [
+            54
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            64
+          ],
+          [
+            48
+          ],
+          [
+            -20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            98
+          ],
+          [
+            50
+          ],
+          [
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100
+          ],
+          [
+            48
+          ],
+          [
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100,
+            104
+          ],
+          [
+            52
+          ],
+          [
+            18,
+            22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            102
+          ],
+          [
+            54
+          ],
+          [
+            20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            12
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            24,
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            62
+          ],
+          {
+            "start": 44,
+            "step": 1,
+            "count": 4
+          },
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            12
+          ],
+          {
+            "start": 44,
+            "step": 1,
+            "count": 4
+          },
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -7,
+            7
+          ],
+          [
+            0
+          ],
+          [
+            82
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -5,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            20,
+            40,
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          {
+            "start": 49,
+            "step": 1,
+            "count": 3
+          },
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            16,
+            28,
+            50
+          ],
+          [
+            0
+          ],
+          [
+            -16,
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            22
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            49,
+            50,
+            51
+          ],
+          [
+            -26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            30,
+            64
+          ],
+          [
+            0
+          ],
+          [
+            -20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          [
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            54
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            49,
+            50,
+            51
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            62
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72
+          ],
+          [
+            0
+          ],
+          [
+            -6,
+            6,
+            12,
+            24,
+            34,
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            79,
+            95
+          ],
+          [
+            0
+          ],
+          [
+            58
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80,
+            96
+          ],
+          [
+            0
+          ],
+          [
+            40,
+            48
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            84
+          ],
+          [
+            0
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            92
+          ],
+          [
+            0
+          ],
+          [
+            -6,
+            6
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            98
+          ],
+          [
+            0
+          ],
+          [
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100
+          ],
+          [
+            0
+          ],
+          [
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            102
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            49,
+            50,
+            51
+          ],
+          [
+            20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            12
+          ],
+          {
+            "start": 8,
+            "step": 8,
+            "count": 5
+          },
+          [
+            24,
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            62
+          ],
+          [
+            49
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12
+          ],
+          [
+            49
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -7,
+            7
+          ],
+          [
+            1,
+            45
+          ],
+          [
+            82
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -5,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            20,
+            40,
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            45
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            48,
+            53
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            16,
+            28,
+            50
+          ],
+          [
+            1
+          ],
+          [
+            -16,
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            22
+          ],
+          [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            53
+          ],
+          [
+            -26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            30,
+            64
+          ],
+          [
+            1
+          ],
+          [
+            -20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            30
+          ],
+          [
+            47
+          ],
+          [
+            -20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          [
+            8,
+            16,
+            24,
+            32,
+            40,
+            49
+          ],
+          [
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            54
+          ],
+          [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            53
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            62
+          ],
+          {
+            "start": 8,
+            "step": 8,
+            "count": 5
+          },
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            64
+          ],
+          [
+            49
+          ],
+          [
+            -20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            71
+          ],
+          {
+            "start": 44,
+            "step": 4,
+            "count": 4
+          },
+          [
+            34,
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72
+          ],
+          [
+            1
+          ],
+          [
+            -6,
+            6,
+            12,
+            24,
+            34,
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            79,
+            95
+          ],
+          [
+            1
+          ],
+          [
+            58
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80,
+            96
+          ],
+          [
+            1
+          ],
+          [
+            40,
+            48
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            84
+          ],
+          [
+            1
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            92
+          ],
+          [
+            1
+          ],
+          [
+            -6,
+            6
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            98
+          ],
+          [
+            1,
+            51
+          ],
+          [
+            50
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100
+          ],
+          [
+            1,
+            49
+          ],
+          [
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          29,
+          0,
+          0,
+          38,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            102
+          ],
+          [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48,
+            53
+          ],
+          [
+            20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          78,
+          1,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            86
+          ],
+          [
+            46
+          ],
+          [
+            46
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10,
+            60,
+            64
+          ],
+          [
+            32,
+            40
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10
+          ],
+          [
+            32,
+            40
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            10,
+            14
+          ],
+          [
+            28,
+            36
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            10,
+            14
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            20,
+            24
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            -26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            48,
+            52
+          ],
+          [
+            32,
+            40
+          ],
+          [
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            52,
+            56
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100,
+            104
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10,
+            60,
+            64
+          ],
+          [
+            46
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -14,
+            -10
+          ],
+          [
+            46
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            10,
+            14
+          ],
+          [
+            42
+          ],
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            10,
+            14
+          ],
+          [
+            50
+          ],
+          [
+            64
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            20,
+            24
+          ],
+          [
+            50
+          ],
+          [
+            -26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            48,
+            52
+          ],
+          [
+            46
+          ],
+          [
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            52,
+            56
+          ],
+          [
+            50
+          ],
+          [
+            10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72
+          ],
+          [
+            42,
+            60
+          ],
+          {
+            "start": 36,
+            "step": 4,
+            "count": 4
+          }
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            100,
+            104
+          ],
+          [
+            50
+          ],
+          [
+            20
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            62
+          ],
+          [
+            32,
+            40
+          ],
+          [
+            22,
+            26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12
+          ],
+          [
+            32,
+            40
+          ],
+          [
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            28,
+            36
+          ],
+          [
+            22,
+            26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            22
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            -28,
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          [
+            32,
+            40
+          ],
+          [
+            -26,
+            -22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            54
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            8,
+            12
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          37,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            102
+          ],
+          [
+            36,
+            44
+          ],
+          [
+            18,
+            22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12,
+            62
+          ],
+          [
+            46
+          ],
+          [
+            22,
+            26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -12
+          ],
+          [
+            46
+          ],
+          [
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            42
+          ],
+          [
+            22,
+            26
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            12
+          ],
+          [
+            50
+          ],
+          [
+            62,
+            66
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            22
+          ],
+          [
+            50
+          ],
+          [
+            -28,
+            -24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          [
+            46
+          ],
+          [
+            -26,
+            -22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            54
+          ],
+          [
+            50
+          ],
+          [
+            8,
+            12
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          35,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            102
+          ],
+          [
+            50
+          ],
+          [
+            18,
+            22
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          4,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -2,
+            2
+          ],
+          [
+            39
+          ],
+          [
+            20,
+            40,
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          4,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -2,
+            2
+          ],
+          [
+            48
+          ],
+          [
+            20,
+            40,
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          4,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          {
+            "start": 74,
+            "step": 4,
+            "count": 3
+          },
+          [
+            52
+          ],
+          [
+            12,
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            -2,
+            2
+          ],
+          {
+            "start": 49,
+            "step": 1,
+            "count": 5
+          },
+          [
+            68
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          {
+            "start": 18,
+            "step": 4,
+            "count": 3
+          },
+          [
+            43
+          ],
+          [
+            -16,
+            -4
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            74,
+            82,
+            86,
+            90
+          ],
+          [
+            43
+          ],
+          [
+            -6,
+            6
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            76,
+            80
+          ],
+          {
+            "start": 53,
+            "step": 1,
+            "count": 5
+          },
+          [
+            24
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            78
+          ],
+          [
+            43
+          ],
+          [
+            6
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          1,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          {
+            "start": 82,
+            "step": 4,
+            "count": 4
+          },
+          [
+            45
+          ],
+          [
+            40,
+            48
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          2,
+          3,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            1
+          ],
+          [
+            40
+          ],
+          [
+            -12
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            16,
+            28
+          ],
+          [
+            43
+          ],
+          {
+            "start": -14,
+            "step": 4,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          {
+            "start": 53,
+            "step": 1,
+            "count": 5
+          },
+          [
+            -12,
+            -8
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            72,
+            92
+          ],
+          [
+            43
+          ],
+          {
+            "start": -4,
+            "step": 4,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          32,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80,
+            96
+          ],
+          [
+            45
+          ],
+          [
+            42,
+            46
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            50
+          ],
+          [
+            52
+          ],
+          {
+            "start": -14,
+            "step": 4,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80
+          ],
+          [
+            44,
+            46,
+            47
+          ],
+          [
+            44
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          3,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            64,
+            68
+          ],
+          [
+            44
+          ],
+          [
+            -10
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          2,
+          0,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            78
+          ],
+          [
+            44
+          ],
+          [
+            44
+          ]
+        ]
+      },
+      {
+        "properties": [
+          130,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            80
+          ],
+          [
+            45,
+            48
+          ],
+          [
+            44
+          ]
+        ]
+      },
+      {
+        "properties": [
+          133,
+          3,
+          2,
+          3,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            74
+          ],
+          {
+            "start": 47,
+            "step": 4,
+            "count": 3
+          },
+          {
+            "start": 38,
+            "step": 4,
+            "count": 3
+          }
+        ]
+      },
+      {
+        "properties": [
+          159,
+          0,
+          0,
+          2,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            0
+          ],
+          [
+            39
+          ],
+          [
+            -8
+          ]
+        ]
+      },
+      {
+        "properties": [
+          167,
+          0,
+          0,
+          1,
+          null,
+          null
+        ],
+        "axes": [
+          [
+            0
+          ],
+          [
+            39
+          ],
+          [
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  "conversionNotes": [
+    "Two grid anchors each contain two different source placements. Preserve both instances at each shared anchor; do not deduplicate solely by position.",
+    "All 4,507 placements are retained, including thin pillar segments. Do not classify an entire type as non-colliding decoration.",
+    "For boxes, rotate their LOCAL center and add the anchor; do not simply put each box at the anchor.",
+    "Use exact meshes for the banked road and twisted transition if no equivalent target block exists.",
+    "Roads and finish gates are not solid bounding boxes. Preserve their open areas.",
+    "The collision meshes already contain authored internal bank/offset transforms. Only apply the placed orientation and translation.",
+    "Geometry conversion does not include PolyTrack vehicle physics, replays or the original driving inputs."
+  ]
+}
